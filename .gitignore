@@ -1,0 +1,8 @@
+.env
+.nnv
+node_modules/
+__pycache__/
+.venv/
+venv/
+frontend/dist/
+chroma_db
